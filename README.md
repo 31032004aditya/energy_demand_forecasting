@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Energy Demand Forecasting — Comparative Analysis of Classical, Machine Learning, and Deep Learning Models
 
 > **M.Tech Thesis Project** — IIT (ISM) Dhanbad  
@@ -145,3 +146,6 @@ This project is part of an academic thesis and is intended for educational and r
 
 - IIT (ISM) Dhanbad, Department of Computer Science & Engineering
 - Victoria (Australia) Electricity Market data providers
+=======
+# energy_demand_forecasting
+>>>>>>> 389da14193159d31254ff8201478828bc57a9324
