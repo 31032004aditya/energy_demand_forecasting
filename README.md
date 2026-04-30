@@ -1,9 +1,8 @@
-<<<<<<< HEAD
 # Energy Demand Forecasting — Comparative Analysis of Classical, Machine Learning, and Deep Learning Models
 
 > **M.Tech Thesis Project** — IIT (ISM) Dhanbad  
-> **Author:** Aditya Kumar (21JE0045)  
-> **Supervisor:** [Your Supervisor Name]
+> **Author:** Aditya Gupt (21JE0045)  
+> **Supervisor:** Prof. Akhilesh Prasad
 
 ---
 
@@ -37,10 +36,10 @@ thesis_model_21JE0045/
 │   └── ensemble-model.ipynb     # Ensemble analysis & comparative results
 ├── images/
 │   ├── all_metrics_comparison.png
-│   ├── ensemble_weights_pie.png
-│   ├── mape_comparison.png
-│   ├── r2_comparison.png
-│   └── rmse_comparison.png
+│   ├── ensemble_r2_comparison.png
+│   ├── ensemble_rmse_comparison.png
+│   ├── ensemble_test_predictions.png
+│   └── ensemble_weights_pie.png
 └── README.md
 ```
 
@@ -62,10 +61,10 @@ thesis_model_21JE0045/
 | Rank | Model | RMSE | MAE | MAPE (%) | R² |
 |:---:|---|:---:|:---:|:---:|:---:|
 | 1 | **XGBoost** | 66.68 | 49.83 | 1.17 | 0.9911 |
-| 2 | **LSTM** | 93.23 | 68.31 | 1.59 | 0.9826 |
+| 2 | **Weighted Ensemble** | 88.53 | 70.85 | 1.74 | 0.9843 |
 | 3 | **Random Forest** | 93.30 | 68.21 | 1.61 | 0.9826 |
-| 4 | **Weighted Ensemble** | 131.54 | 102.22 | 2.48 | 0.9044 |
-| 5 | **Simple Ensemble** | 348.47 | 284.95 | 7.13 | 0.5460 |
+| 4 | **LSTM** | 95.86 | 70.45 | 1.66 | 0.9816 |
+| 5 | **Simple Ensemble** | 287.41 | 238.03 | 6.11 | 0.8346 |
 | 6 | **SARIMA** | 706.18 | 573.00 | 14.34 | 0.0014 |
 | 7 | **ARIMA** | 782.95 | 665.42 | 16.96 | −0.2275 |
 
@@ -73,7 +72,7 @@ thesis_model_21JE0045/
 
 - **XGBoost** achieves the best overall performance with an RMSE of **66.68** and R² of **0.9911** on the test set.
 - **Machine learning** and **deep learning** models significantly outperform classical ARIMA/SARIMA approaches.
-- The **Weighted Ensemble** (inverse-RMSE weighting) substantially outperforms the **Simple Ensemble**, demonstrating the value of performance-based model weighting.
+- The **Weighted Ensemble** (inverse-RMSE weighting) substantially outperforms the **Simple Ensemble**, securing the 2nd overall rank and demonstrating the value of performance-based model weighting.
 - Classical models (ARIMA, SARIMA) show poor performance on this dataset, with negative or near-zero R² values.
 
 ---
@@ -103,8 +102,7 @@ pip install numpy pandas matplotlib scikit-learn xgboost tensorflow statsmodels 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/thesis_model_21JE0045.git
-   cd thesis_model_21JE0045
+   git clone https://github.com/31032004aditya/energy_demand_forecasting.git
    ```
 
 2. Launch Jupyter Notebook:
@@ -128,10 +126,10 @@ The `images/` directory contains the following comparison charts:
 
 | File | Description |
 |---|---|
-| `rmse_comparison.png` | RMSE comparison across all models (Validation & Test) |
-| `mape_comparison.png` | MAPE comparison across all models |
-| `r2_comparison.png` | R² score comparison across all models |
-| `all_metrics_comparison.png` | Comprehensive multi-metric comparison |
+| `all_metrics_comparison.png` | Comprehensive multi-metric comparison across all models |
+| `ensemble_r2_comparison.png` | R² score comparison: Individual Models vs Ensembles |
+| `ensemble_rmse_comparison.png` | RMSE comparison: Individual Models vs Ensembles |
+| `ensemble_test_predictions.png` | Test Set Predictions Comparison: Actual vs. Forecasted Demand |
 | `ensemble_weights_pie.png` | Weighted ensemble model contribution breakdown |
 
 ---
@@ -144,8 +142,5 @@ This project is part of an academic thesis and is intended for educational and r
 
 ## 🤝 Acknowledgments
 
-- IIT (ISM) Dhanbad, Department of Computer Science & Engineering
+- IIT (ISM) Dhanbad, Department of Mathematics & Computing
 - Victoria (Australia) Electricity Market data providers
-=======
-# energy_demand_forecasting
->>>>>>> 389da14193159d31254ff8201478828bc57a9324
